@@ -1,5 +1,4 @@
-### **Welcome to the proyectoRol wiki!**
-> Normalizacion: 
+### Normalizacion: 
     > TextBox --> txtName || ZB: txtAlineamiento<br>
     > ComboBox --> cbName || ZB: cbRaza<br>
     > Buttom --> cmdAccion || ZB: cmdSave<br>
