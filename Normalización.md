@@ -14,5 +14,6 @@
 <li>Variables siempre con la primera en minúscula y camelCase</li>
 <li>Comentar siempre encima de cada función. Al escribir "///" sobre una función en VS se genera una plantilla para rellenar automáticamente</li>
 <li>Comentar todo código que sea necesario</li>
+<li> !!! La aritmética siempre es más rápida que los bucles !!!
 </ul>
 </p>
