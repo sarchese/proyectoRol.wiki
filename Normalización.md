@@ -1,7 +1,10 @@
 Normalizacion: <br>
-> TextBox --> txtName || ZB: txtAlineamiento
-> ComboBox --> cbName || ZB: cbRaza
-> Buttom --> cmdAccion || ZB: cmdSave
-> Metodos siempre con la primera en Mayúscula
-> variables siempre con la primera en Minúscula
-> Comentar siempre encima de cada funcion, si fuese necesario explicar lo que hace
+<ul>
+<li>TextBox --&gt; txtName || ZB: txtAlineamiento</li>
+<li>ComboBox --&gt; cbName || ZB: cbRaza</li>
+<li>Button --&gt; btnAccion || ZB: btnSave</li>
+<li>Metodos y Clases siempre con la primera en Mayúscula y camelCase</li>
+<li>Variables siempre con la primera en minúscula y camelCase</li>
+<li>Comentar siempre encima de cada función. Al escribir "///" sobre una función en VS se genera una plantilla para rellenar automáticamente</li>
+<li>Comentar todo código que sea necesario</li>
+</ul>
