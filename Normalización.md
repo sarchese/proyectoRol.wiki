@@ -1,4 +1,5 @@
-Normalizacion: <br>
+<h3>Elementos:<h3>
+<p>
 <ul>
 <li>TextBox --&gt; txtName || ZB: txtAlineamiento</li>
 <li>ComboBox --&gt; cbName || ZB: cbRaza</li>
@@ -8,3 +9,4 @@ Normalizacion: <br>
 <li>Comentar siempre encima de cada función. Al escribir "///" sobre una función en VS se genera una plantilla para rellenar automáticamente</li>
 <li>Comentar todo código que sea necesario</li>
 </ul>
+</p>
